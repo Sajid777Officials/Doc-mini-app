@@ -1,0 +1,7 @@
+@import "tailwindcss";
+*{
+    font-family:"Gilroy" ;
+}
+ ::selection{
+    color:#FFFF00;
+ }
